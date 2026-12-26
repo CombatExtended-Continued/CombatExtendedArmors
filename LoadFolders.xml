@@ -15,4 +15,8 @@
 		<li>/</li>
 		<li>1.6</li>
 	</v1.6>
+	<v1.7> <!-- Currently no reason to create a 1.7 folder. -->
+		<li>/</li>
+		<li>1.6</li>
+	</v1.7>	
 </loadFolders>
